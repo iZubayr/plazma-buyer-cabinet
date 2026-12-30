@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>Заявка №853933 — Плазма</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+<header><div class="header-inner"><a class="identity" href="#main"><span class="logo" aria-hidden="true">P<span>.</span></span><span>ПЛАЗМА<small>КАБИНЕТ ПОКУПАТЕЛЯ</small></span></a><div class="header-actions"><span class="demo">УЧЕБНЫЕ ДАННЫЕ</span><button id="theme" type="button" aria-pressed="false" aria-label="Тёмная тема">◐ <span>Тема</span></button></div></div></header>
+<div class="workspace">
+<nav aria-label="Разделы заявки"><div class="nav-title">РАБОЧЕЕ ПРОСТРАНСТВО</div><a class="nav-active" href="#main"><span aria-hidden="true">▤</span> Заявка <small>01</small></a><a href="#items"><span aria-hidden="true">≡</span> Позиции</a><a href="#invoice"><span aria-hidden="true">▧</span> Счёт</a><a href="#payer"><span aria-hidden="true">◇</span> Реквизиты</a><div class="nav-footer">Демонстрационный кабинет<br>Без реальных платежей</div></nav>
+<main id="main">
+<div class="crumb">Кабинет покупателя <span>/</span> Заявка</div>
+<section class="intro" aria-labelledby="order-title"><div><div class="eyebrow">ЗАЯВКА НА ПОСТАВКУ</div><h1 id="order-title">№853933</h1><p id="buyer">ООО Учебный покупатель</p></div><div class="scenario"><label for="scenario">Сценарий демонстрации</label><select id="scenario"><option value="matching" selected>Подбор товаров</option><option value="received">Заявка принята</option><option value="offer">Предложение из 9 позиций</option><option value="paid">Частичная поставка в работе</option></select></div></section>
+<section class="status" aria-labelledby="status-title"><div class="status-head"><div><div class="eyebrow">ХОД ОБРАБОТКИ</div><h2 id="status-title">Подбор товаров</h2></div><span id="action-label" class="chip">Действий от вас не требуется</span></div><ol id="steps" class="steps"></ol><p id="status-copy" aria-live="polite"></p></section>
+<div class="content-grid">
+<section class="panel items" id="items" aria-labelledby="items-title"><div class="panel-heading"><div><div class="eyebrow">СОСТАВ ЗАЯВКИ</div><h2 id="items-title">Товарные позиции <span class="count" id="total-count"></span></h2></div><span id="coverage" class="small"></span></div>
+<div id="exception" class="exception" role="status"><div><strong id="exception-title">1 позиция ожидает подбора</strong><p id="exception-copy">Она не включена в текущую сумму.</p></div><button id="show-pending" type="button">Показать →</button></div>
+<div class="controls"><div class="filters" role="group" aria-label="Фильтр позиций"><button data-filter="all" aria-pressed="true">Все <b id="all-n">10</b></button><button data-filter="matched" aria-pressed="false">Подобрано <b id="matched-n">9</b></button><button data-filter="pending" aria-pressed="false">Ожидают <b id="pending-n">1</b></button></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Поиск по товарам" aria-label="Поиск по товарам"></label></div>
+<div id="list-count" class="sr-only" aria-live="polite"></div>
+<table class="lines"><thead><tr><th scope="col">Позиция · предложение поставщика</th><th scope="col">Кол-во</th><th scope="col">Цена</th><th scope="col">Сумма</th><th scope="col">Отгрузка</th></tr></thead><tbody id="rows"></tbody></table>
+<p id="empty" hidden>По вашему запросу ничего не найдено. Попробуйте изменить фильтр.</p><div class="table-footer"><span id="table-note"></span><strong id="table-total"></strong></div></section>
+<aside>
+<section class="panel total" id="invoice" aria-labelledby="invoice-title"><div class="eyebrow">СТОИМОСТЬ И ДОКУМЕНТЫ</div><h2 id="invoice-title">Текущая сумма</h2><div id="total" class="amount">—</div><p id="price-note"></p><dl class="facts"><div><dt>Оценено</dt><dd id="priced">—</dd></div><div><dt>Оплата</dt><dd id="payment">Не оплачено</dd></div></dl><div class="document"><span class="pdf-mark">PDF</span><div><strong>Счёт DEMO-853933</strong><small>Учебный документ · не для оплаты</small></div></div><a id="download" class="primary" href="invoice-demo.pdf" download="invoice-demo.pdf">↓ Скачать счёт (PDF)</a><a class="preview" href="invoice-demo.pdf" target="_blank" rel="noopener">Открыть PDF ↗</a><p id="invoice-note" class="small">Учебный счёт по девяти оценённым позициям.</p></section>
+<section class="panel detail" id="payer"><div class="eyebrow">РЕКВИЗИТЫ</div><h2>Покупатель / плательщик</h2><dl class="payer" id="payer-data"></dl></section>
+<section class="panel detail"><div class="eyebrow">ЧТО ДАЛЬШЕ</div><h2 id="next-title">Дождаться подбора</h2><p id="next-copy"></p><div class="footnote">Все данные учебные. Оплата и изменение заявки в этом прототипе не выполняются.</div></section>
+</aside></div>
+<footer>№853933 · Прототип кабинета покупателя <span>Данные из учебной заявки</span></footer>
+</main></div>
+<script type="module" src="app.js"></script></body></html>
